@@ -13,11 +13,12 @@ the owner-authored migration specifications for clean-room replacements.
 
 ## Project tracking and recovery
 
-Use the single organization-level GitHub Project **PySparky development** for
-planned work across all PySparky repositories. Keep issues in their owning
-repositories, add active work to the shared project, and do not create another
-organization, repository, team, or local Kanban board. Follow the
-[organization project-tracking policy](https://github.com/PySparky/.github/blob/main/CONTRIBUTING.md#project-tracking-and-recovery).
+Use the single private organization-level GitHub Project for strategic work
+across all PySparky repositories. Keep issues in their owning repositories and
+add active strategic work when you have maintainer access. Contributors without
+Project access should use issues in the owning repository; board access is not
+required to contribute. Do not create another organization, repository, team,
+or local Kanban board. Follow the [organization project-tracking policy](https://github.com/PySparky/.github/blob/main/CONTRIBUTING.md#project-tracking-and-recovery).
 For substantial work, use a private workspace `TASK.md` checklist; do not
 create remote issues for temporary steps.
 
