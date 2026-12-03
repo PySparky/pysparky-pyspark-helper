@@ -22,9 +22,9 @@ mise run docs:check
 ```
 
 `mise run docs:serve` starts the local development server. GitHub Actions runs
-the same build and output validation on pull requests and pushes to `main`. A
-workflow dispatch from `main` publishes a validated Pages artifact after the
-repository's Pages source is set to GitHub Actions.
+the same build and output validation on pull requests and pushes to `main`.
+Pushes to `main` publish a validated Pages artifact; a workflow dispatch from
+`main` is available for manual redeployment.
 
 ## Routes
 
