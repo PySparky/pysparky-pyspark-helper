@@ -1,0 +1,19 @@
+{
+  "name": "pysparky-helper-docs",
+  "private": true,
+  "type": "module",
+  "packageManager": "pnpm@12.26.0",
+  "engines": {
+    "node": ">=22.23.4"
+  },
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro build",
+    "preview": "astro preview"
+  },
+  "devDependencies": {
+    "@astrojs/starlight": "0.43.2",
+    "astro": "7.4.14",
+    "starlight-pydocs": "0.5.1"
+  }
+}

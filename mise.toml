@@ -1,0 +1,24 @@
+[tools]
+node = "22.23.5"
+pnpm = "12.26.0"
+uv = "0.13.10"
+
+[tasks."docs:install"]
+description = "Install the locked documentation dependencies"
+run = "pnpm install --frozen-lockfile"
+
+[tasks."docs:serve"]
+description = "Serve the documentation site with live reload"
+run = "pnpm dev"
+
+[tasks."docs:build"]
+description = "Build the static site and generated API reference"
+run = "pnpm build"
+
+[tasks."docs:check"]
+description = "Build and validate the production documentation output"
+run = ["pnpm build", "python scripts/validate_docs.py"]
+
+[tasks."docs:preview"]
+description = "Preview the production documentation build"
+run = "pnpm preview"

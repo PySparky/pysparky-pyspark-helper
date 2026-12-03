@@ -33,3 +33,12 @@ create remote issues for temporary steps.
 - Prefer explicit functions and native Spark APIs in any separately approved
   changes. Do not add new class mutation, hidden actions, or implicit sessions.
 - Keep work scoped to its issue and preserve active branches and pull requests.
+
+## Documentation site
+
+- The maintained site source is `src/content/docs/`; do not edit generated API output under `dist/`.
+- The site uses pinned Astro, Starlight, and starlight-pydocs dependencies plus Griffe 2.4.1 for source extraction.
+- Preserve the published project Pages base path `/pysparky-pyspark-helper` and existing documentation routes when changing content.
+- Build and validate with `mise install`, `mise run docs:install`, and `mise run docs:check`.
+- Preserve the root CC0 grant and existing license metadata; refer to the licensing page when documenting the unresolved difference.
+- Changes to the docs deployment must not run package publishing or change package dependencies.
