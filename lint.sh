@@ -12,5 +12,5 @@ echo "=== pytest ==="
 pytest
 echo "=== build ==="
 python -m build
-echo "=== mkdocs ==="
-mkdocs serve -w docs
+echo "=== documentation ==="
+mise run docs:serve

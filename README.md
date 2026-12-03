@@ -36,3 +36,21 @@ pip install pysparky[ai]
 # Reference:
 > https://github.com/apache/spark/tree/master/python/pyspark
 > https://github.com/mrpowers-io/quinn
+
+## Documentation
+
+The legacy documentation and generated Python API reference are published at
+<https://pysparky.github.io/pysparky-pyspark-helper/>. The maintained site
+source is in `src/content/docs/`; its package API pages are generated from
+`pysparky/` during the build.
+
+To build the site locally with its pinned toolchain:
+
+```sh
+mise install
+mise run docs:install
+mise run docs:check
+```
+
+The repository's CC0 license file and the legacy package's MIT metadata are
+both recorded in the [licensing notes](https://pysparky.github.io/pysparky-pyspark-helper/about/licensing/).
