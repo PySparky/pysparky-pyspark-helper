@@ -1,2 +1,0 @@
-# General
-::: pysparky.transformations.general
